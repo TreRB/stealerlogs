@@ -1,0 +1,1 @@
+.stealc-target.test	TRUE	/	TRUE	1893456000	sid	stealc-synth-cookie

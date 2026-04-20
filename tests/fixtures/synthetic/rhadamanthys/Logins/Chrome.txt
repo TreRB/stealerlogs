@@ -1,0 +1,7 @@
+URL: https://rhad-target.test/login
+Username: ivy@synth.test
+Password: RhadFakePW1
+
+URL: https://rhad-target.test/ssh
+Username: ops@synth.test
+Password: RhadFakePW2

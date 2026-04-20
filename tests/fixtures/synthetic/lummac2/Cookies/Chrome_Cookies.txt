@@ -1,0 +1,1 @@
+.lumma-synth.test	TRUE	/	TRUE	1893456000	auth	lumma-synthetic

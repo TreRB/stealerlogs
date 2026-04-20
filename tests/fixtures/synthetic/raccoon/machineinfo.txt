@@ -1,0 +1,8 @@
+Raccoon Stealer synthetic log
+IP: 203.0.113.99
+Country: Testland
+HWID: RACCOON-SYNTH-1
+OS: Windows 7
+Hostname: RACCOON-SYNTH-PC
+Username: raccoonuser
+Log date: 2026-04-10 14:30:00

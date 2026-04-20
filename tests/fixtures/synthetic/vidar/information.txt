@@ -1,0 +1,7 @@
+Vidar log generated for synthetic test fixture
+IP: 203.0.113.45
+Country: Testland
+OS: Windows 11
+Machine Name: SYNTH-VIDAR-PC
+Username: vidaruser
+Log date: 2026-04-16 08:22:33

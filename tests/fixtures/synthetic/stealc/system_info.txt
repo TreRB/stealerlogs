@@ -1,0 +1,8 @@
+StealC log (synthetic)
+IP: 198.51.100.200
+Country: Testland
+HWID: STEALC-SYNTH-01
+OS: Windows 10 Pro
+Machine Name: STEALC-SYNTH-PC
+Username: stealcuser
+Log date: 2026-04-12 09:00:00

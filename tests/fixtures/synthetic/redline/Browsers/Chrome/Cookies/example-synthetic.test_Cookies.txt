@@ -1,0 +1,2 @@
+.example-synthetic.test	TRUE	/	TRUE	1893456000	sessionid	synth-cookie-abc
+.example-synthetic.test	FALSE	/	FALSE	1893456000	pref	en-us

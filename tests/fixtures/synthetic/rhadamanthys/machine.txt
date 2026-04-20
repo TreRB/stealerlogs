@@ -1,0 +1,8 @@
+Rhadamanthys synthetic log
+IP: 198.51.100.3
+Country: Testland
+HWID: RHAD-SYNTH-01
+OS: Windows 10 Enterprise
+Hostname: RHAD-SYNTH-PC
+Username: rhaduser
+Log date: 2026-04-09 11:10:00

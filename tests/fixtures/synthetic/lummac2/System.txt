@@ -1,0 +1,9 @@
+Lumma Stealer Report
+
+IP: 192.0.2.15
+Country: Testland
+HWID: LUMMA-SYNTH-0001
+Operating System: Windows 10 Home
+Machine Name: LUMMA-SYNTH-PC
+Username: lummatest
+Log date: 2026-04-17 12:00:00

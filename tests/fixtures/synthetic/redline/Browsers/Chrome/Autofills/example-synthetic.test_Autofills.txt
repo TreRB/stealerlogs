@@ -1,0 +1,5 @@
+Name: email
+Value: synth-user1@example.test
+
+Name: full_name
+Value: Synthetic Person

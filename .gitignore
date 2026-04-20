@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+.python-version
+
+# Test + coverage
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.tox/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Tool output
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.jsonl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local scratch
+/tmp/
+/sandbox/

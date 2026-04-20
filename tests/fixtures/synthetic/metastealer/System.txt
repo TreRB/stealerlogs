@@ -1,0 +1,8 @@
+MetaStealer log (synthetic)
+IP: 203.0.113.55
+Country: Testland
+HWID: META-SYNTH-01
+OS: Windows 10 Pro
+Computer Name: META-SYNTH-PC
+Username: metauser
+Log date: 2026-04-08 13:45:00

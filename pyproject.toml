@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valtik-stealerlogs"
+version = "0.1.0"
+description = "Unified parser library for infostealer log dumps (Redline, Vidar, Raccoon, LummaC2, StealC, ACRStealer, Rhadamanthys, MetaStealer)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Valtik Studios LLC", email = "tre@valtikstudios.com" },
+]
+keywords = [
+    "infostealer",
+    "stealer",
+    "redline",
+    "vidar",
+    "lumma",
+    "stealc",
+    "raccoon",
+    "acrstealer",
+    "rhadamanthys",
+    "metastealer",
+    "threat-intelligence",
+    "dfir",
+    "incident-response",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = [
+    "click>=8.1",
+    "rich>=13.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://valtikstudios.com"
+Repository = "https://github.com/valtikstudios/valtik-stealerlogs"
+Issues = "https://github.com/valtikstudios/valtik-stealerlogs/issues"
+
+[project.scripts]
+stealerlogs = "stealerlogs.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+stealerlogs = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra"

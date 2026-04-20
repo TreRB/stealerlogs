@@ -1,0 +1,8 @@
+ACRStealer report (synthetic)
+IP: 192.0.2.222
+Country: Testland
+HWID: ACR-SYNTH-01
+OS: Windows 11 Pro
+Computer Name: ACR-SYNTH-PC
+Username: acruser
+Log date: 2026-04-11 16:45:00

@@ -1,0 +1,15 @@
+--- Chrome ---
+
+URL: https://raccoon-target.test/login
+Username: frank@synth.test
+Password: RaccoonFake1
+
+URL: https://raccoon-target.test/panel
+Username: admin@synth.test
+Password: RaccoonFake2
+
+--- Firefox ---
+
+URL: https://raccoon-secondary.test/
+Username: grace@synth.test
+Password: RaccoonFake3

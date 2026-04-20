@@ -1,0 +1,1 @@
+.vidar-target.test	TRUE	/	TRUE	1893456000	vidar_session	synthetic-cookie-xyz
